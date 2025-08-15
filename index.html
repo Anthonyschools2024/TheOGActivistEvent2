@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rebel Alliance: Petition Drive Resistance Jam</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles for this page -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c0a09; /* A very dark, almost black color */
+        }
+        .font-orbitron {
+            font-family: 'Orbitron', sans-serif;
+        }
+        /* Custom text shadow for a neon glow effect */
+        .text-glow-yellow {
+            text-shadow: 0 0 5px rgba(250, 204, 21, 0.6), 0 0 10px rgba(250, 204, 21, 0.5);
+        }
+        .text-glow-orange {
+            text-shadow: 0 0 5px rgba(249, 115, 22, 0.6), 0 0 10px rgba(249, 115, 22, 0.5);
+        }
+        /* Fade-in animation styles */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Pulsing Glow Animation */
+        @keyframes pulse-glow-yellow {
+            0%, 100% { text-shadow: 0 0 5px rgba(250, 204, 21, 0.6), 0 0 10px rgba(250, 204, 21, 0.5); }
+            50% { text-shadow: 0 0 10px rgba(250, 204, 21, 0.8), 0 0 20px rgba(250, 204, 21, 0.6); }
+        }
+        @keyframes pulse-glow-orange {
+            0%, 100% { text-shadow: 0 0 5px rgba(249, 115, 22, 0.6), 0 0 10px rgba(249, 115, 22, 0.5); }
+            50% { text-shadow: 0 0 10px rgba(249, 115, 22, 0.8), 0 0 20px rgba(249, 115, 22, 0.6); }
+        }
+        .animate-pulse-glow-yellow {
+            animation: pulse-glow-yellow 4s infinite ease-in-out;
+        }
+        .animate-pulse-glow-orange {
+            animation: pulse-glow-orange 4s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-stone-950 text-slate-200 antialiased">
+
+    <!-- Main Container -->
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 max-w-5xl">
+
+        <!-- Header Section -->
+        <header class="text-center mb-12 fade-in-up">
+            <h1 class="font-orbitron text-4xl sm:text-5xl md:text-6xl text-yellow-400 text-glow-yellow uppercase tracking-wider animate-pulse-glow-yellow">The Rebel Alliance</h1>
+            <h2 class="font-orbitron text-3xl sm:text-4xl md:text-5xl text-white uppercase">Petition Drive Resistance Jam</h2>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+            <!-- Left Column: Details & Artists -->
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- When & Where Section -->
+                <section class="bg-slate-800/50 rounded-2xl p-6 border border-orange-500/50 shadow-lg fade-in-up">
+                    <h3 class="font-orbitron text-2xl text-orange-500 text-glow-orange mb-4 animate-pulse-glow-orange">Transmission Coordinates</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <!-- Rebel Alliance Icon -->
+                            <svg class="w-8 h-8 text-orange-500 shrink-0" role="img" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><title>Rebel Alliance</title><path d="M12 2l2.361 6.126H21l-5.232 4.098 2.36 6.126L12 14.225l-6.128 4.125 2.36-6.126L3 8.126h6.639L12 2z"/></svg>
+                            <div>
+                                <p class="font-bold text-lg text-white">Thursday, August 21st</p>
+                                <p class="text-slate-300">Docking bay opens at 1930 hours</p>
+                            </div>
+                        </div>
+                        <a href="https://www.google.com/maps/place/303+N+Cincinnati+Ave,+Tulsa,+OK+74103/@36.1603061,-95.994235,16z/data=!3m1!4b1!4m6!3m5!1s0x87b6eb830f0bf51f:0xa07a3f59ec10a445!8m2!3d36.1603061!4d-95.9916654!16s%2Fg%2F11c1gtchdc?entry=ttu" target="_blank" rel="noopener noreferrer" class="block p-2 -m-2 rounded-lg hover:bg-slate-700/50 transition-colors duration-200">
+                            <div class="flex items-center space-x-4">
+                                <svg class="w-8 h-8 text-orange-500 shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                                <div>
+                                    <p class="font-bold text-lg text-white">Rebel Outpost: The Cantina (Gypsy Coffee House)</p>
+                                    <p class="text-slate-300">303 N Cincinnati Ave, Tulsa System</p>
+                                    <p class="text-orange-500 text-sm font-semibold underline">Set Your Navicomputer</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- About the Event Section -->
+                <section class="fade-in-up">
+                    <h3 class="font-orbitron text-2xl text-yellow-400 text-glow-yellow mb-4 animate-pulse-glow-yellow">Mission Briefing</h3>
+                    <div class="space-y-4 text-slate-300 text-lg leading-relaxed">
+                        <p>Join the resistance against the Galactic Empire's oppressive prohibition! We're calling all artist scoundrels, and rebels to a "secret gathering." Bring your own sacred herbs of the Outer Rim and artistic skills to create propaganda posters to inspire the galaxy!</p>
+                        <p>We will be coming together to sign the petition (SQ837) and to exercise our freedoms as a galactic community! A friendly competition will be held for the most inspiring piece of rebel art. The winner will be rewarded with the rare cache of 50 Republic Credits! We'll also have a live transmission from a network of allied musicians!</p>
+                        <div class="text-center my-6">
+                            <span class="font-orbitron text-2xl text-amber-400 bg-amber-400/10 border-2 border-amber-400 rounded-lg py-3 px-6 inline-block">!! ENTRY IS FREE - THE REBELLION IS FOR EVERYONE !!</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Featured Artists Section -->
+                <section class="fade-in-up text-center space-y-8">
+                    <div>
+                        <h3 class="font-orbitron text-2xl text-yellow-400 text-glow-yellow mb-2 animate-pulse-glow-yellow">Featuring Live Transmissions From</h3>
+                        <p class="text-slate-400 mb-6">Tap an operative's designation to view their Alliance file.</p>
+                        <div class="flex flex-wrap justify-center items-center gap-4 sm:gap-5">
+                            <a href="https://www.instagram.com/yako.mp3/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" class="inline-block bg-slate-800 text-white font-bold py-2 px-4 rounded-full shadow-md border-2 border-transparent hover:border-orange-500 hover:scale-105 transform transition-all duration-300 ease-in-out">Jack Kifer</a>
+                            <a href="https://www.instagram.com/grinnin_pickr?utm_source=ig_web_button_share_sheet&igsh=MWY5eTAyaDUyMGJvOQ==" target="_blank" rel="noopener noreferrer" class="inline-block bg-slate-800 text-white font-bold py-2 px-4 rounded-full shadow-md border-2 border-transparent hover:border-orange-500 hover:scale-105 transform transition-all duration-300 ease-in-out">Joshua Crain</a>
+                            <a href="https://www.instagram.com/josemphetamine_1?utm_source=ig_web_button_share_sheet&igsh=cW13cjF4NjhzOHR3" target="_blank" rel="noopener noreferrer" class="inline-block bg-slate-800 text-white font-bold py-2 px-4 rounded-full shadow-md border-2 border-transparent hover:border-orange-500 hover:scale-105 transform transition-all duration-300 ease-in-out">Josie</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-orbitron text-xl text-yellow-400 text-glow-yellow mb-4">Special Feature</h3>
+                        <div class="flex justify-center">
+                             <a href="https://www.instagram.com/andreleneire?utm_source=ig_web_button_share_sheet&igsh=MXBhcHR5cmY1aWZhNw==" target="_blank" rel="noopener noreferrer" class="inline-block bg-slate-800 text-white font-bold py-2 px-4 rounded-full shadow-md border-2 border-transparent hover:border-orange-500 hover:scale-105 transform transition-all duration-300 ease-in-out">Andre Le' Naire</a>
+                        </div>
+                    </div>
+                     <div>
+                        <h3 class="font-orbitron text-xl text-yellow-400 text-glow-yellow mb-4">Hosted By</h3>
+                        <div class="flex justify-center">
+                            <a href="https://www.instagram.com/anthon10999/" target="_blank" rel="noopener noreferrer" class="inline-block bg-slate-800 text-white font-bold py-2 px-4 rounded-full shadow-md border-2 border-transparent hover:border-orange-500 hover:scale-105 transform transition-all duration-300 ease-in-out">Ace the Poet</a>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Right Column: RSVP Form -->
+            <div class="lg:col-span-1">
+                <aside class="bg-slate-800/50 rounded-2xl p-6 border border-yellow-500/50 shadow-lg sticky top-8 fade-in-up">
+                    <h3 class="font-orbitron text-2xl text-center text-yellow-400 text-glow-yellow mb-4 animate-pulse-glow-yellow">Enlist in the Rebellion</h3>
+                    
+                    <p class="text-sm text-slate-300 mb-4 text-center">Join the cause by leaving your designation and comms channel. This channel is secure and will only be used for critical mission updates.</p>
+                    
+                    <p class="text-amber-400 font-bold text-center mb-6">Enlist today for a chance to win an authentic Rebel Alliance T-shirt!</p>
+
+                    <form id="rsvp-form" action="https://formspree.io/f/xgvyrlev" method="POST">
+                        <div class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-slate-300 mb-1">Full Designation</label>
+                                <input type="text" id="name" name="name" required class="w-full bg-slate-700 border border-slate-600 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none transition duration-200">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-slate-300 mb-1">Comms Channel (Phone)</label>
+                                <input type="tel" id="phone" name="phone" required class="w-full bg-slate-700 border border-slate-600 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none transition duration-200">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-slate-300 mb-1">Message / Tactical Ideas</label>
+                                <textarea id="message" name="message" rows="4" class="w-full bg-slate-700 border border-slate-600 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none transition duration-200"></textarea>
+                            </div>
+                        </div>
+                        <div class="mt-6">
+                            <button type="submit" id="submit-button" class="w-full font-orbitron text-lg bg-gradient-to-r from-orange-600 to-yellow-500 text-white py-3 px-6 rounded-lg hover:opacity-90 transition-opacity duration-200 shadow-lg animate-pulse">
+                                Join the Rebellion
+                            </button>
+                        </div>
+                    </form>
+                    <div id="form-status" class="mt-4 text-center"></div>
+                </aside>
+            </div>
+
+        </div>
+        
+        <!-- Footer -->
+        <footer class="text-center mt-12 pt-8 border-t border-slate-700 fade-in-up">
+            <p class="text-slate-500 font-bold text-lg">MAY THE FORCE BE WITH YOU</p>
+            <p class="text-slate-500 text-sm mt-2">&copy; 2025 ACE'S ENTERTAINMENT STUDIOS. ALL RIGHTS RESERVED.</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript for Form Submission & Animations -->
+    <script>
+        // --- Form Submission Logic ---
+        const form = document.getElementById('rsvp-form');
+        const statusDiv = document.getElementById('form-status');
+        const submitButton = document.getElementById('submit-button');
+
+        async function handleSubmit(event) {
+            event.preventDefault();
+            const data = new FormData(event.target);
+            
+            submitButton.disabled = true;
+            submitButton.textContent = 'Sending Transmission...';
+            
+            try {
+                const response = await fetch(event.target.action, {
+                    method: form.method,
+                    body: data,
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    statusDiv.innerHTML = '<p class="text-green-400">Transmission received! Welcome to the Rebellion.</p>';
+                    form.reset();
+                    form.style.display = 'none';
+                } else {
+                    const responseData = await response.json();
+                    if (Object.hasOwnProperty.call(responseData, 'errors')) {
+                        const errorMsg = responseData["errors"].map(error => error["message"]).join(", ");
+                        throw new Error(errorMsg);
+                    } else {
+                        throw new Error('Oops! There was a problem with the HoloNet connection.');
+                    }
+                }
+            } catch (error) {
+                statusDiv.innerHTML = `<p class="text-red-400">${error.message}</p>`;
+            } finally {
+                 if (form.style.display !== 'none') {
+                    submitButton.disabled = false;
+                    submitButton.textContent = 'Join the Rebellion';
+                }
+            }
+        }
+        form.addEventListener("submit", handleSubmit);
+
+        // --- Fade-in Animation Logic ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElements = document.querySelectorAll('.fade-in-up');
+            animatedElements.forEach((el, index) => {
+                // Stagger the animation start time
+                setTimeout(() => {
+                    el.classList.add('visible');
+                }, index * 200);
+            });
+        });
+    </script>
+
+</body>
+</html>
